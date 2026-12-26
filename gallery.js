@@ -19,7 +19,7 @@ const trips = {
     kodaikanal: {
         title: "kodaikanal Trip",
         eyebrow: "FRIENDS • NATURE • MEMORIES",
-        description: "Our Aanakatti travel memories",
+        description: "Our kodaikanal travel memories",
         photos: [
             {
                 src: "images/kodaikanal/kodaikanal-1.jpeg",
