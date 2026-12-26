@@ -16,6 +16,49 @@ let activePhotos = [];
 let activeIndex = 0;
 
 const trips = {
+    kodaikanal: {
+        title: "kodaikanal Trip",
+        eyebrow: "FRIENDS • NATURE • MEMORIES",
+        description: "Our Aanakatti travel memories",
+        photos: [
+            {
+                src: "images/kodaikanal/kodaikanal-1.jpeg",
+                alt: "kodaikanal trip photos"
+            },
+            {
+                src: "images/kodaikanal/kodaikanal-2.jpeg",
+                alt: "kodaikanal trip photos"
+            },
+            {
+                src: "images/kodaikanal/kodaikanal-3.jpeg",
+                alt: "kodaikanal trip photos"
+            },
+            {
+                src: "images/kodaikanal/kodaikanal-4.jpeg",
+                alt: "kodaikanal trip photos"
+            },
+            {
+                src: "images/kodaikanal/kodaikanal-5.jpeg",
+                alt: "kodaikanal trip photos"
+            },
+            {
+                src: "images/kodaikanal/kodaikanal-6.jpeg",
+                alt: "kodaikanal trip photos"
+            },
+            {
+                src: "images/kodaikanal/kodaikanal-7.jpeg",
+                alt: "kodaikanal trip photos"
+            },
+            {
+                src: "images/kodaikanal/kodaikanal-8.jpeg",
+                alt: "kodaikanal trip photos"
+            },
+            {
+                src: "images/kodaikanal/kodaikanal-9.jpeg",
+                alt: "kodaikanal trip photos"
+            },
+        ]
+    },
     aanakatti: {
         title: "Aanakatti Trip",
         eyebrow: "FRIENDS • NATURE • MEMORIES",
@@ -33,7 +76,7 @@ const trips = {
                 src: "images/Trip-1/aanakatti-4.webp",
                 alt: "Aanakatti trip memories"
             },
-             {
+            {
                 src: "images/Trip-1/aanakatti-5.jpg",
                 alt: "Aanakatti trip memories"
             },
