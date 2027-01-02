@@ -61,7 +61,7 @@ body {
 }
 
 .gallery-title {
-    text-align:center;
+    text-align: center;
     color: white;
     padding: 30px;
     /* background: #00000050; */
@@ -368,4 +368,15 @@ footer a {
     max-height: 80vh;
     width: auto;
     height: auto;
+}
+
+/* One Day Trips Section */
+.one-day-heading {
+    margin-top: 65px;
+    padding-top: 45px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.one-day-heading h2 {
+    color: #0f766e;
 }
