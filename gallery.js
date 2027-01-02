@@ -57,7 +57,7 @@ const trips = {
                 src: "images/kodaikanal/kodaikanal-9.jpeg",
                 alt: "kodaikanal trip photos"
             },
-             {
+            {
                 src: "images/kodaikanal/kodaikanal-10.jpeg",
                 alt: "kodaikanal trip photos"
             },
@@ -196,6 +196,15 @@ const trips = {
                 alt: "Wayanad trip photo 5"
             }
         ]
+    },
+    kanthalloor: {
+        title: "Kanthalloor One Day Trip",
+        eyebrow: "ONE DAY TRIP • TRAVEL MEMORIES",
+        description: "November 14, 2026",
+        photos: Array.from({ length: 18 }, (_, i) => ({
+            src: `images/kanthalloor/kanthalloor-${i + 1}.jpeg`,
+            alt: `Kanthalloor trip photo ${i + 1}`
+        }))
     },
     kasaragod: {
         title: "Kasaragod Trip",
