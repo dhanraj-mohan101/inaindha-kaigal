@@ -57,6 +57,10 @@ const trips = {
                 src: "images/kodaikanal/kodaikanal-9.jpeg",
                 alt: "kodaikanal trip photos"
             },
+             {
+                src: "images/kodaikanal/kodaikanal-10.jpeg",
+                alt: "kodaikanal trip photos"
+            },
         ]
     },
     aanakatti: {
